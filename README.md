@@ -12,3 +12,8 @@ npm ci          # installer les dépendances
 npm run lint    # vérifier le style du code
 npm test        # lancer les tests
 ```
+
+## Dépôt GitHub
+
+https://github.com/yous-ai/boutique-livraison
+
